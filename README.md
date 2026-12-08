@@ -1,10 +1,11 @@
-# Christian Mpabuka — PinkMap AI Applications Portfolio
-# Course: ITAI 2277 — Artificial Intelligence Applications
-# Project: PinkMap — Traffic-Aware Navigation for Houston
-# Team: Phu, Jose, Mary, and Christian Mpabuka
-# Project repository: https://github.com/phunguyenm/PinkMap
-# My GitHub profile: https://github.com/ChristianMp15
-# About This Portfolio
+## Christian Mpabuka — PinkMap AI Applications Portfolio
+## Professor: Sitaram Ayyagari
+## Course: ITAI 2277 — Artificial Intelligence Applications
+## Project: PinkMap — Traffic-Aware Navigation for Houston
+## Team: Phu, Jose, Mary, and Christian Mpabuka
+## Project repository: https://github.com/phunguyenm/PinkMap
+## My GitHub profile: https://github.com/ChristianMp15
+## About This Portfolio
 This portfolio documents my work and learning throughout the ITAI 2277 PinkMap project. PinkMap is a team-developed, Houston-focused navigation prototype that helps users compare routes using traffic-aware travel-time estimates. The project combines an interactive mapping application with a data collection and machine-learning workflow.
 
 My contributions focused on technical planning, traffic-pattern analysis, baseline modeling, model evaluation, error analysis, and demonstrating and improving the navigation application. The project was completed collaboratively; this README distinguishes my documented responsibilities from shared team deliverables.
